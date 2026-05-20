@@ -1,5 +1,6 @@
 .markdown {
   @apply text-lg leading-relaxed;
+  @apply prose prose-lg dark:prose-invert max-w-none;
 }
 
 .markdown p,

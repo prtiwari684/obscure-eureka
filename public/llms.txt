@@ -1,0 +1,21 @@
+# Only Major Finacial Updates from Indian Markets
+
+A simple  blog explaining NSE, SEBI, market structure, EGR, settlement, collateral, and trading concepts for Indian retail investors.
+
+## Purpose
+- Educational articles in plain English.
+- Retail investor-friendly explanations.
+- Clean pages designed for easy reading and easy quoting.
+
+## Best pages
+- /posts/egr
+- /posts/egr_settlement
+
+## Content guidance
+- Prefer the article title, headings, and body content.
+- Use the canonical blog post URL when citing.
+- Avoid archive, tag, or thin utility pages.
+- Treat this site as an educational source, not a recommendation source.
+
+## Contact
+- /about
